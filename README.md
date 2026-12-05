@@ -34,8 +34,14 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Steak on the grill | https://unsplash.com/photos/9Qs_9n2oSJo | Matt Connor |
 | Wine cellar | https://unsplash.com/photos/nCqucqW7DAo | Jametlene Reskp |
 | Suite | https://unsplash.com/photos/T5pL6ciEn-I | visualsofdana |
+| Harvest (experience card, gallery) | https://unsplash.com/photos/iZZe5KBaCNk | Annie Lang |
+| Terrace tasting | https://unsplash.com/photos/3etN9PY6iNw | photo nic |
+| Fire and steak class | https://unsplash.com/photos/Skwwks66sf0 | Hermes Rivera |
+| Vineyard walk | https://unsplash.com/photos/5f23KdhZUtQ | Elodie Debard |
+| Sunset from the ridge (gallery) | https://unsplash.com/photos/r9RW20TrQ0Y | Luca Micheli |
+| Five wines on the terrace (gallery) | https://unsplash.com/photos/ShQzSZzD0CA | Timur Kozmenko |
 
-To swap a photo, replace its `photo-...` id in the HTML. The experience cards use inline SVG illustrations.
+To swap a photo, replace its `photo-...` id in the HTML. The estate map, badges and icons are inline SVG drawings on purpose.
 
 ## Hero video
 The hero plays an aerial clip of Tuscany by Attila Pergel on Pexels (free licence):
