@@ -20,14 +20,22 @@ wine.html           Stub
 experiences.html    Stub
 book.html           Booking request form (demo, sends nothing)
 css/style.css       All styles (palette and fonts at the top)
-assets/img/         Images (generated with Canva AI)
 assets/video/       Fallback hero clip (slow pan over the hero image)
 ```
 
 ## Images
-`hero.jpg`, `steak.jpg`, `cellar.jpg`, `suite.jpg` and `pool.jpg` were generated with Canva AI for this project.
-The copies in this folder are low-resolution stand-ins. For sharp images, download each one at full size from Canva
-and save it over the file with the same name in `assets/img/`. The experience cards use inline SVG illustrations.
+Photos are free stock images from Unsplash (Unsplash License), loaded from Unsplash's image CDN at web sizes
+(about 2000px wide for the hero, 1200px elsewhere, compressed and served as WebP/AVIF where the browser supports it).
+
+| Used for | Photo | Photographer |
+|---|---|---|
+| Hero poster, vineyard | https://unsplash.com/photos/pnigODapPek | Johny Goerend |
+| House and pool | https://unsplash.com/photos/cCb5SMpxusA | Nick George |
+| Steak on the grill | https://unsplash.com/photos/9Qs_9n2oSJo | Matt Connor |
+| Wine cellar | https://unsplash.com/photos/nCqucqW7DAo | Jametlene Reskp |
+| Suite | https://unsplash.com/photos/T5pL6ciEn-I | visualsofdana |
+
+To swap a photo, replace its `photo-...` id in the HTML. The experience cards use inline SVG illustrations.
 
 ## Hero video
 The hero plays an aerial clip of Tuscany by Attila Pergel on Pexels (free licence):
