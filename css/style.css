@@ -322,3 +322,31 @@ a.round:hover{background:var(--ink);color:var(--cream)}
   html{scroll-behavior:auto}
   .hero .rise,.hero-media .c1,.reveal,.pillar-media img{animation:none!important}
 }
+
+/* Experiences and gallery arrows: same round buttons as the offers */
+.exp-band,.gallery-band{position:relative}
+.car-nav{display:flex;width:108px;min-height:48px;flex:none}
+.car-nav .nav-set{display:none;gap:12px}
+.car-nav .nav-1{display:flex}
+.exp-band:has(:is(#exp-1,#exp-1p,#exp-2,#exp-2p,#exp-3,#exp-3p,#exp-4,#exp-4p,#exp-5,#exp-5p):target) .exp-nav .nav-1{display:none}
+.exp-band:has(:is(#exp-1,#exp-1p):target) .exp-nav .nav-1,.exp-band:has(:is(#exp-2,#exp-2p):target) .exp-nav .nav-2,.exp-band:has(:is(#exp-3,#exp-3p):target) .exp-nav .nav-3,.exp-band:has(:is(#exp-4,#exp-4p):target) .exp-nav .nav-4,.exp-band:has(:is(#exp-5,#exp-5p):target) .exp-nav .nav-5{display:flex}
+.gallery-band:has(:is(#gal-1,#gal-1p,#gal-2,#gal-2p,#gal-3,#gal-3p,#gal-4,#gal-4p,#gal-5,#gal-5p,#gal-6,#gal-6p,#gal-7,#gal-7p,#gal-8,#gal-8p):target) .gal-nav .nav-1{display:none}
+.gallery-band:has(:is(#gal-1,#gal-1p):target) .gal-nav .nav-1,.gallery-band:has(:is(#gal-2,#gal-2p):target) .gal-nav .nav-2,.gallery-band:has(:is(#gal-3,#gal-3p):target) .gal-nav .nav-3,.gallery-band:has(:is(#gal-4,#gal-4p):target) .gal-nav .nav-4,.gallery-band:has(:is(#gal-5,#gal-5p):target) .gal-nav .nav-5,.gallery-band:has(:is(#gal-6,#gal-6p):target) .gal-nav .nav-6,.gallery-band:has(:is(#gal-7,#gal-7p):target) .gal-nav .nav-7,.gallery-band:has(:is(#gal-8,#gal-8p):target) .gal-nav .nav-8{display:flex}
+.exp-card,.gallery figure{position:relative;scroll-snap-stop:always;scroll-margin-top:120px;scroll-margin-right:200vw}
+.car-mark{position:absolute;left:0;top:0;width:1px;height:1px;scroll-margin-top:120px}
+.exp-nav{anchor-name:--exp-nav}
+.gal-nav{anchor-name:--gal-nav}
+.exp-track,.offer-track,.gallery{scrollbar-width:none}
+.exp-track::-webkit-scrollbar,.offer-track::-webkit-scrollbar,.gallery::-webkit-scrollbar{display:none}
+@supports selector(::scroll-button(*)){
+  .car-nav .nav-set{display:none!important}
+  .exp-track,.gallery{scroll-behavior:smooth}
+  .exp-track::scroll-button(*),.gallery::scroll-button(*){position:absolute;top:anchor(top);width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background-color:var(--beige);color:var(--ink);cursor:pointer;font:400 22px/1 var(--sans);display:grid;place-items:center;transition:background-color .3s var(--ease),color .3s var(--ease)}
+  .exp-track::scroll-button(*){position-anchor:--exp-nav}
+  .gallery::scroll-button(*){position-anchor:--gal-nav}
+  .exp-track::scroll-button(left),.gallery::scroll-button(left){content:"\2190" / "Previous";left:anchor(left)}
+  .exp-track::scroll-button(right),.gallery::scroll-button(right){content:"\2192" / "Next";left:calc(anchor(left) + 60px)}
+  .exp-track::scroll-button(*):hover,.gallery::scroll-button(*):hover{background-color:var(--ink);color:var(--cream)}
+  .exp-track::scroll-button(*):disabled,.gallery::scroll-button(*):disabled{opacity:.35;cursor:default;background-color:var(--beige);color:var(--ink)}
+  .exp-track::scroll-button(*):focus-visible,.gallery::scroll-button(*):focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+}
