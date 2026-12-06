@@ -244,6 +244,32 @@ p{margin:0 0 1em;max-width:65ch}
 .offer-card p{color:var(--ink-soft);font-size:15px}
 .offer-card .btn{align-self:flex-start;margin-top:auto}
 @media (max-width:900px){.offers{grid-template-columns:1fr}}
+/* Offer arrows: CSS scroll buttons where supported, :target links elsewhere (no JavaScript) */
+.offers{position:relative}
+.offer-nav{display:flex;margin-top:28px;min-height:48px;anchor-name:--offer-nav}
+.nav-set{display:none;gap:12px}
+.nav-1{display:flex}
+.offers:has(.offer-card:target) .nav-1{display:none}
+.offers:has(:is(#offer-1p,#offer-2p,#offer-3p,#offer-4p):target) .nav-1{display:none}
+.offers:has(:is(#offer-1p):target) .nav-1,.offers:has(:is(#offer-2,#offer-2p):target) .nav-2,.offers:has(:is(#offer-3,#offer-3p):target) .nav-3,.offers:has(:is(#offer-4,#offer-4p):target) .nav-4{display:flex}
+.offer-card{position:relative}
+.offer-mark{position:absolute;left:0;top:0;width:1px;height:1px;scroll-margin-top:120px}
+.offer-card{scroll-margin-top:120px;scroll-margin-right:200vw}
+.round{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--beige);border:1px solid var(--ink);color:var(--ink);transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.round svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+a.round:hover{background:var(--ink);color:var(--cream)}
+.round[aria-disabled=true]{opacity:.35;cursor:default}
+@supports selector(::scroll-button(*)){
+  .offer-nav .nav-set{display:none!important}
+  .offer-track{scroll-behavior:smooth}
+  .offer-track::scroll-button(*){position:absolute;position-anchor:--offer-nav;top:anchor(top);width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background-color:var(--beige);color:var(--ink);cursor:pointer;font:400 22px/1 var(--sans);display:grid;place-items:center;transition:background-color .3s var(--ease),color .3s var(--ease)}
+  .offer-track::scroll-button(left){content:"\2190" / "Previous offer";left:anchor(left)}
+  .offer-track::scroll-button(right){content:"\2192" / "Next offer";left:calc(anchor(left) + 60px)}
+  .offer-track::scroll-button(*):hover{background-color:var(--ink);color:var(--cream)}
+  .offer-track::scroll-button(*):disabled{opacity:.35;cursor:default;background-color:var(--beige);color:var(--ink)}
+  .offer-track::scroll-button(*):focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+}
+
 @media (max-width:600px){.offer-track{grid-auto-columns:84%}}
 
 /* Gallery */
