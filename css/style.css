@@ -685,3 +685,9 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
   main section:not(.hero):not(.page-hero) img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
   main section:not(.hero):not(.page-hero) :is(a,article,figure,li,label,.pillar-media,.xp-media,.dn-media,.wn-story-media,.wn-maker-media,.wn-club-media,.wn-terroir-img,.intro-frame):hover img{scale:1.06}
 }
+/* Footer social icons */
+.site-footer .socials{display:flex;gap:10px;margin-top:6px}
+.socials a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(246,239,227,.35);color:var(--cream);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.socials a:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.socials a:focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
