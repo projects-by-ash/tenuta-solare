@@ -148,7 +148,7 @@ p{margin:0 0 1em;max-width:65ch}
 .exp-card{scroll-snap-align:start;background:var(--white);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .exp-card .art{aspect-ratio:4/3;overflow:hidden}
 .exp-card .art img,.exp-card .art svg{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
-.exp-card:hover .art img,.exp-card:hover .art svg{transform:scale(1.05)}
+
 .exp-card .body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
 .exp-card .meta{font-size:13px;color:var(--ink-soft);margin-bottom:6px}
 .exp-card p{font-size:15px;color:var(--ink-soft)}
@@ -231,7 +231,7 @@ p{margin:0 0 1em;max-width:65ch}
 .moment::before{content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;border-radius:50%;background:var(--terracotta);box-shadow:0 0 0 5px var(--cream);transform:translate(-50%,-50%)}
 .moment .ph{aspect-ratio:3/2;overflow:hidden;border-radius:var(--radius);background:var(--beige)}
 .moment .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.moment:hover .ph img{transform:scale(1.04)}
+
 .moment:nth-child(even) .ph{order:2}
 .moment:nth-child(even) .txt{text-align:right}
 .moment:nth-child(even) .txt p{margin-left:auto}
@@ -255,7 +255,7 @@ p{margin:0 0 1em;max-width:65ch}
 .offer-card h3{font-size:26px;margin-bottom:14px}
 .offer-card .img{aspect-ratio:1/1;overflow:hidden;border-radius:var(--radius);margin-bottom:18px;position:relative}
 .offer-card .img img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
-.offer-card:hover .img img{transform:scale(1.05)}
+
 .offer-card .tag{position:absolute;left:14px;top:14px;background:var(--terracotta);color:var(--cream);font-size:13px;padding:6px 12px;border-radius:999px}
 .offer-card p{color:var(--ink-soft);font-size:15px}
 .offer-card .btn{align-self:flex-start;margin-top:auto}
@@ -301,7 +301,7 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 .gallery figure:nth-child(odd) .ph{aspect-ratio:2/3}
 .gallery figure:nth-child(even) .ph{aspect-ratio:3/2}
 .gallery img,.gallery svg{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s var(--ease)}
-.gallery figure:hover img,.gallery figure:hover svg{transform:scale(1.04)}
+
 .gallery figcaption{font-family:var(--serif);font-style:italic;font-size:18px;margin-top:10px;color:var(--ink-soft)}
 
 /* Testimonials */
@@ -399,7 +399,7 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 .xp:nth-child(even) .xp-media{order:2}
 .xp-media{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);background:var(--beige)}
 .xp-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.xp:hover .xp-media img{transform:scale(1.04)}
+
 .xp-num{position:absolute;left:20px;top:16px;font:italic 500 44px/1 var(--serif);color:var(--cream);text-shadow:0 2px 16px rgba(0,0,0,.35)}
 .xp-text h2{font-size:clamp(34px,3.6vw,52px);margin-bottom:16px}
 .xp-text>p:not(.kicker){color:var(--ink-soft)}
@@ -418,7 +418,7 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 .xp-card{text-decoration:none;color:inherit}
 .xp-card .ph{aspect-ratio:4/3;overflow:hidden;border-radius:var(--radius);margin-bottom:16px;background:var(--beige)}
 .xp-card img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.xp-card:hover img{transform:scale(1.05)}
+
 .xp-card .kicker{margin-bottom:2px}
 .xp-card h3{font-size:26px}
 @media (max-width:900px){.xp{grid-template-columns:1fr}.xp:nth-child(even) .xp-media{order:0}.xp-media{aspect-ratio:4/3}.xp-glance ul{grid-template-columns:repeat(2,minmax(0,1fr))}.xp-cards{grid-template-columns:1fr}}
@@ -484,7 +484,7 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 .wn-wines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
 .wn-wine .ph{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);margin-bottom:18px;background:var(--beige)}
 .wn-wine img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.wn-wine:hover img{transform:scale(1.04)}
+
 .wn-wine .kicker{margin-bottom:2px}
 .wn-wine h3{font-size:clamp(28px,2.4vw,34px)}
 .wn-wine>p:not(.kicker){color:var(--ink-soft)}
@@ -637,7 +637,7 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 .bk-room input,.bk-add input{position:absolute;opacity:0;width:1px;height:1px}
 .bk-room-ph{display:block;aspect-ratio:3/2;background:var(--beige);overflow:hidden}
 .bk-room-ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-.bk-room:hover img{transform:scale(1.04)}
+
 .bk-room-body{display:flex;flex-direction:column;gap:4px;padding:16px 18px 18px}
 .bk-room-body b{font:500 24px/1.2 var(--serif)}
 .bk-room-body span{font-size:14px;color:var(--ink-soft)}
@@ -677,3 +677,11 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 @media (min-width:961px){.st-room-band{padding-bottom:calc(var(--section-y) + 64px)}}
 .wn-years li:last-child{padding-bottom:0}
 .badge{padding-top:0;padding-bottom:0}
+/* Image hover zoom, site-wide: images scale inside their rounded frame. Uses the scale property so it never fights the scroll-reveal or settle transforms. */
+.intro-frame{overflow:hidden;border-radius:var(--radius)}
+.intro-frame img{display:block}
+.st-gal figure{overflow:hidden}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  main section:not(.hero):not(.page-hero) img{transition:scale .8s cubic-bezier(.2,.7,.2,1)}
+  main section:not(.hero):not(.page-hero) :is(a,article,figure,li,label,.pillar-media,.xp-media,.dn-media,.wn-story-media,.wn-maker-media,.wn-club-media,.wn-terroir-img,.intro-frame):hover img{scale:1.06}
+}
