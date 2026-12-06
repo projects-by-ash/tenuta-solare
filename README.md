@@ -48,9 +48,9 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
 
 ## Hero video
-The hero plays a slow drone shot over a Tuscan villa among the hills, by Oskar Gross on Pexels (free licence):
-https://www.pexels.com/video/34350685/ . It loads straight from Pexels at 2560×1440. Until it loads (or if it can't),
-a sharp Unsplash photo of the vineyard at sunset (Johny Goerend) shows instead.
+The hero plays a drone shot of an evening dinner under string lights in the Italian countryside, by Marian Croitoru on Pexels
+(free licence): https://www.pexels.com/video/20212126/ . It loads straight from Pexels at 2560×1440. The poster is the clip's own
+Pexels preview frame, which shows until the video starts.
 
 ## How it works without JavaScript
 - Mobile menu: a hidden checkbox and a label (the hamburger icon)
