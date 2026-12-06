@@ -80,16 +80,27 @@ p{margin:0 0 1em;max-width:65ch}
 .hero .rise.d1{animation-delay:.15s}.hero .rise.d2{animation-delay:.3s}.hero .rise.d3{animation-delay:.45s}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .credit{position:absolute;right:12px;bottom:8px;font-size:11px;opacity:.7;color:var(--cream);text-decoration:none}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(30,20,14,.45) 0%,rgba(30,20,14,.05) 35%,rgba(30,20,14,.65) 100%)}
-@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1.5%,-1%)}}
-.hero-inner{padding-top:140px;padding-bottom:clamp(32px,5vw,56px)}
-.hero h1{margin-bottom:.15em}
-.hero .lede{font-size:clamp(17px,1.6vw,20px);max-width:44ch;opacity:.92}
-.hero .kicker{color:#f3c9a0}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(ellipse 62% 55% at 50% 46%,rgba(22,15,10,.5) 0%,rgba(22,15,10,.18) 65%,rgba(22,15,10,0) 100%),
+  linear-gradient(180deg,rgba(22,15,10,.4) 0%,rgba(22,15,10,0) 22%,rgba(22,15,10,0) 62%,rgba(22,15,10,.6) 100%)}
+.hero{align-items:center;text-align:center}
+.hero-inner{display:flex;flex-direction:column;align-items:center;padding-top:clamp(120px,17vh,190px);padding-bottom:clamp(100px,14vh,150px)}
+.hero .eyebrow{display:flex;align-items:center;gap:16px;margin:0 0 clamp(18px,2.4vw,28px);font:500 clamp(11px,.9vw,13px)/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:#f3dcc0}
+.hero .eyebrow::before,.hero .eyebrow::after{content:"";width:clamp(24px,4vw,48px);height:1px;background:currentColor;opacity:.7}
+.hero h1{font-size:clamp(46px,7.4vw,116px);font-weight:500;line-height:.98;letter-spacing:-.015em;max-width:16ch;margin:0 0 clamp(16px,2vw,24px);text-shadow:0 2px 34px rgba(0,0,0,.28)}
+.hero h1 em{display:block;font-style:italic;color:#f6dfc4}
+.hero .lede{text-wrap:balance;font-size:clamp(16px,1.35vw,19px);line-height:1.6;max-width:46ch;margin:0 auto clamp(18px,2vw,24px);opacity:.92;text-shadow:0 1px 18px rgba(0,0,0,.3)}
+.hero-link{color:var(--cream);font-size:14px;font-weight:500;letter-spacing:.04em;text-decoration:none;padding-bottom:3px;border-bottom:1px solid rgba(246,239,227,.6);transition:border-color .3s var(--ease)}
+.hero-link:hover{border-color:var(--cream)}
+.hero .rise.d4{animation-delay:.6s}
+.scroll-cue{position:absolute;left:50%;bottom:clamp(18px,3vh,30px);transform:translateX(-50%);width:24px;height:40px;border:1.5px solid rgba(246,239,227,.75);border-radius:14px;animation:fadein 1s 1.2s ease both}
+.scroll-cue span{position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:2px;background:var(--cream);animation:cue 2s ease-in-out 1.6s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}70%{opacity:1;transform:translateY(12px)}100%{opacity:0;transform:translateY(14px)}}
+@media (max-height:700px),(max-width:600px){.scroll-cue{display:none}}
 
 /* Booking bar */
-.booking{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1px;margin-top:clamp(28px,4vw,48px);background:rgba(255,250,242,.25);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(8px)}
-.booking label{display:flex;flex-direction:column;gap:4px;padding:14px 18px;background:rgba(246,239,227,.94);color:var(--ink);font-size:12px;font-weight:500;color:var(--ink-soft)}
+.booking{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1px;width:min(100%,880px);margin-top:clamp(32px,4.5vw,52px);background:rgba(255,250,242,.25);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(8px);text-align:left;box-shadow:0 24px 50px -28px rgba(0,0,0,.6)}
+.booking label{display:flex;flex-direction:column;gap:4px;padding:14px 18px;background:rgba(246,239,227,.94);font-size:12px;font-weight:500;color:var(--ink-soft)}
 .booking input,.booking select{font:500 16px var(--sans);color:var(--ink);background:transparent;border:0;padding:2px 0;width:100%}
 .booking button{border-radius:0;min-height:100%;padding:0 32px}
 @media (max-width:760px){.booking{grid-template-columns:1fr 1fr}.booking label:nth-of-type(3){grid-column:1/-1}.booking button{grid-column:1/-1;min-height:54px}}
@@ -311,5 +322,5 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .hero .rise,.hero-media .c1,.reveal,.pillar-media img{animation:none!important}
+  .hero .rise,.hero-media .c1,.scroll-cue,.scroll-cue span,.reveal,.pillar-media img{animation:none!important}
 }
