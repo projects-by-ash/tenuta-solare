@@ -206,23 +206,31 @@ p{margin:0 0 1em;max-width:65ch}
 @media (max-width:900px){.trust ul{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:32px}.badge:nth-child(4){border-left:0}}
 @media (max-width:520px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}.badge{border-left:0}.trust li:last-child{grid-column:1/-1}}
 
-/* Estate map */
-.map-band{background:var(--cream)}
-.map-head{text-align:center;margin-bottom:36px}
-.map-head p{margin-inline:auto}
-.map-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
-.map-frame{background:#efe6cf;border-radius:var(--radius);padding:12px;box-shadow:0 18px 40px -24px rgba(42,33,28,.4)}
-.map-frame svg{display:block;width:100%;height:auto}
-.map-frame text{font-family:var(--sans)}
-.pin circle{transition:transform .3s var(--ease);transform-box:fill-box;transform-origin:center}
-.pin:hover circle{transform:scale(1.2)}
-.legend{list-style:none;margin:0;padding:0;counter-reset:pin;display:grid;gap:12px}
-.legend li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;font-size:15px;line-height:1.4}
-.legend li::before{counter-increment:pin;content:counter(pin);width:30px;height:30px;border-radius:50%;background:var(--terracotta);color:var(--white);display:grid;place-items:center;font-size:13px;font-weight:500}
-.legend b{display:block;font-weight:500}
-.legend span{color:var(--ink-soft);font-size:14px}
-@media (max-width:980px){.map-grid{grid-template-columns:1fr}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:600px){.legend{grid-template-columns:1fr}.map-frame{padding:6px;margin-inline:calc(-1*var(--gutter));border-radius:0;overflow-x:auto}.map-frame svg{width:680px;max-width:none}}
+/* A day at Tenuta Solare (timeline) */
+.day-head{text-align:center;max-width:640px;margin:0 auto clamp(40px,5vw,64px)}
+.day-head p{margin-inline:auto}
+.timeline{list-style:none;margin:0;padding:0;position:relative;counter-reset:m}
+.timeline::before{content:"";position:absolute;left:50%;top:12px;bottom:12px;width:1px;background:rgba(42,33,28,.22)}
+.moment{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(56px,8vw,128px);align-items:center;padding:clamp(20px,3vw,36px) 0}
+.moment::before{content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;border-radius:50%;background:var(--terracotta);box-shadow:0 0 0 5px var(--cream);transform:translate(-50%,-50%)}
+.moment .ph{aspect-ratio:3/2;overflow:hidden;border-radius:var(--radius);background:var(--beige)}
+.moment .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.moment:hover .ph img{transform:scale(1.04)}
+.moment:nth-child(even) .ph{order:2}
+.moment:nth-child(even) .txt{text-align:right}
+.moment:nth-child(even) .txt p{margin-left:auto}
+.moment .time{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--terracotta);margin:0 0 4px}
+.moment h3{font-size:clamp(28px,3vw,38px);margin:0 0 12px}
+.moment .txt p:not(.time){color:var(--ink-soft);max-width:42ch}
+.day-cta{text-align:center;margin-top:clamp(32px,4vw,56px)}
+@media (max-width:760px){
+  .timeline::before{left:6px}
+  .moment{grid-template-columns:1fr;gap:16px;padding:0 0 36px 32px}
+  .moment::before{left:6px;top:8px;transform:translateX(-50%)}
+  .moment:nth-child(even) .ph{order:0}
+  .moment:nth-child(even) .txt{text-align:left}
+  .moment:nth-child(even) .txt p{margin-left:0}
+}
 
 /* Special offers */
 .offers{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:clamp(32px,5vw,72px)}

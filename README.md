@@ -40,8 +40,13 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Vineyard walk | https://unsplash.com/photos/5f23KdhZUtQ | Elodie Debard |
 | Sunset from the ridge (gallery) | https://unsplash.com/photos/r9RW20TrQ0Y | Luca Micheli |
 | Five wines on the terrace (gallery) | https://unsplash.com/photos/ShQzSZzD0CA | Timur Kozmenko |
+| A day: harvest at dawn | https://unsplash.com/photos/ApoYbda6_3Y | Thomas Schaefer |
+| A day: lunch under the pergola | https://unsplash.com/photos/0nLUljZ1cls | Paulina S. |
+| A day: cellar tour | https://unsplash.com/photos/ymeKNdGU3R0 | Liv Kao |
+| A day: sunset terrace | https://unsplash.com/photos/0Nbbp8TfDBc | Mattia Poli |
+| A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
-To swap a photo, replace its `photo-...` id in the HTML. The estate map, badges and icons are inline SVG drawings on purpose.
+To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
 
 ## Hero video
 The hero plays an aerial clip of Tuscany by Attila Pergel on Pexels (free licence):
