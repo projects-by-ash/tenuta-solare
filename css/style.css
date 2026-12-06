@@ -43,8 +43,10 @@ p{margin:0 0 1em;max-width:65ch}
 .link-arrow:hover::after{margin-left:6px}
 
 /* Header */
-.site-header{position:absolute;inset:0 0 auto;z-index:50;color:var(--cream);transition:background .4s var(--ease),color .4s var(--ease),box-shadow .4s var(--ease)}
-.site-header.solid,.site-header.always-solid{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 rgba(42,33,28,.1)}
+.site-header{position:fixed;inset:0 0 auto;z-index:50;color:var(--cream);transition:background .4s var(--ease),color .4s var(--ease),box-shadow .4s var(--ease)}
+.site-header.solid,.site-header.always-solid{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 rgba(42,33,28,.1),0 8px 24px rgba(42,33,28,.06)}
+/* Browsers without scroll-driven animations get a solid sticky header */
+@supports not (animation-timeline: scroll()){.site-header{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 rgba(42,33,28,.1),0 8px 24px rgba(42,33,28,.06)}}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
 .logo svg{width:34px;height:34px;flex:none}
@@ -317,7 +319,7 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 }
 @supports (animation-timeline: scroll()) {
   .site-header:not(.always-solid){position:fixed;animation:solidify linear both;animation-timeline:scroll(root);animation-range:0 160px}
-  @keyframes solidify{from{background:transparent;color:var(--cream);box-shadow:none}to{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 rgba(42,33,28,.1)}}
+  @keyframes solidify{from{background:transparent;color:var(--cream);box-shadow:none}to{background:var(--cream);color:var(--ink);box-shadow:0 1px 0 rgba(42,33,28,.1),0 8px 24px rgba(42,33,28,.06)}}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
