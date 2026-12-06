@@ -16,7 +16,7 @@ python3 -m http.server 8000
 index.html          Homepage (finished)
 stay.html           Stub
 dine.html           Stub
-wine.html           Stub
+wine.html           Built
 experiences.html    Built
 book.html           Booking request form (demo, sends nothing)
 css/style.css       All styles (palette and fonts at the top)
@@ -46,6 +46,14 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Private winemaker dinner | https://unsplash.com/photos/2NanN16SP7s | Fantesca Estate & Winery |
 | Proposal on the ridge | https://unsplash.com/photos/O1fZYFpXvFQ | Ani Kolleshi |
 | Group and company days | https://unsplash.com/photos/nnQO__uWMrE | Birk Enwald |
+| Wine: hero, villa among the vines | https://unsplash.com/photos/h2m-eLgr6i8 | Rafael Peier |
+| Wine: our story, barrel cellar | https://unsplash.com/photos/NUD6cWNdBv8 | Daniel Vogel |
+| Wine: terroir, misty vineyard | https://unsplash.com/photos/vDz61AKzSU0 | Lx1 |
+| Wine: Solare Rosso Riserva | https://unsplash.com/photos/o6qJsBV5m-I | Moses Sichach |
+| Wine: Collina Bianco | https://unsplash.com/photos/mS18eBbUyrI | Puscas Adryan |
+| Wine: Vin Santo del Sole | https://unsplash.com/photos/L7VB4rOwcRQ | Kateryna T |
+| Wine: the winemaker | https://unsplash.com/photos/8Ivc2OSs_Ng | Timothé Durand |
+| Wine: cellar shop and club | https://unsplash.com/photos/8Q242-OzA7k | Federica Abbinante |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.

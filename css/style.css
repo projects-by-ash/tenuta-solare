@@ -435,7 +435,50 @@ a.round:hover{background:var(--ink);color:var(--cream)}
 .band .wrap>:last-child,.band .wrap>:last-child>:last-child,.band .wrap>:last-child>:last-child>:last-child{margin-bottom:0}
 .exp-track,.offer-track,.gallery{padding-bottom:0}
 /* Two plain cream bands in a row share one gap instead of doubling it */
-main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band)+.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band){padding-top:0}
+main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-maker,.wn-club)+.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-maker,.wn-club){padding-top:0}
 .intro-figure{margin:0}
 .xp-card>:last-child,.page-hero .wrap>:last-child{margin-bottom:0}
 @media (max-width:640px){.review-track{padding-bottom:0}}
+
+/* Wine page */
+.wn-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.wn-story-media,.wn-maker-media,.wn-club-media{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);background:var(--beige)}
+.wn-story-media img,.wn-maker-media img,.wn-club-media img,.wn-terroir-img img{width:100%;height:100%;object-fit:cover}
+.wn-story-text>p:not(.kicker){color:var(--ink-soft)}
+.wn-years{list-style:none;margin:28px 0 0;padding:0;border-left:1px solid var(--line)}
+.wn-years li{position:relative;display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:10px 0 10px 24px}
+.wn-years li::before{content:"";position:absolute;left:-5px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--terracotta)}
+.wn-years b{font:italic 500 22px/1.2 var(--serif);color:var(--terracotta)}
+.wn-years span{font-size:15px;color:var(--ink-soft)}
+.wn-terroir{background:var(--beige)}
+.wn-terroir-img{aspect-ratio:21/9;overflow:hidden;border-radius:var(--radius);background:var(--cream)}
+.wn-facts{list-style:none;margin:0;padding:var(--strip-y) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;text-align:center}
+.wn-facts li{border-left:1px solid var(--line);padding:0 12px}
+.wn-facts li:first-child{border-left:0}
+.wn-facts b{display:block;font:500 clamp(30px,3.2vw,44px)/1.1 var(--serif);margin-bottom:6px}
+.wn-facts span{font-size:14px;color:var(--ink-soft)}
+.wn-wines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
+.wn-wine .ph{aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius);margin-bottom:18px;background:var(--beige)}
+.wn-wine img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.wn-wine:hover img{transform:scale(1.04)}
+.wn-wine .kicker{margin-bottom:2px}
+.wn-wine h3{font-size:clamp(28px,2.4vw,34px)}
+.wn-wine>p:not(.kicker){color:var(--ink-soft)}
+.wn-wine .xp-facts{grid-template-columns:1fr;margin:20px 0 0}
+.wn-maker{background:var(--dark);color:var(--cream)}
+.wn-maker .kicker{color:#f3dcc0}
+.wn-maker-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.wn-maker blockquote{margin:0 0 24px;font:500 clamp(26px,2.8vw,40px)/1.25 var(--serif)}
+.wn-name b{display:block;font-weight:500;font-size:17px}
+.wn-name{font-size:14px;opacity:.85}
+.wn-maker p:last-child{opacity:.9}
+.xp-card .link-arrow{display:inline-block;margin-top:14px}
+.wn-club{background:var(--beige)}
+.wn-club-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.wn-club-media{order:2}
+.wn-club p:not(.kicker){color:var(--ink-soft)}
+.wn-list{margin:0 0 28px;padding:0;list-style:none;display:grid;gap:10px}
+.wn-list li{padding-left:22px;position:relative}
+.wn-list li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--terracotta)}
+@media (max-width:900px){.wn-story,.wn-maker-grid,.wn-club-grid{grid-template-columns:1fr}.wn-story-media,.wn-maker-media,.wn-club-media{aspect-ratio:4/3}.wn-club-media{order:0}.wn-wines{grid-template-columns:1fr}.wn-facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.wn-facts li:nth-child(3){border-left:0}.wn-terroir-img{aspect-ratio:4/3}}
+@media (max-width:520px){.wn-years li{grid-template-columns:1fr;gap:2px}}
