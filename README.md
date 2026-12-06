@@ -70,6 +70,7 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Dine: chef plating steak | https://unsplash.com/photos/MaWMfm-HCqQ | Urban Gyllström |
 | Dine: fresh pasta by hand | https://unsplash.com/photos/4nXkhLCrkLo | Jorge Zapata |
 | Dine: estate olive oil | https://unsplash.com/photos/M88V7K64hTA | Ahmet Koç |
+| Book: hero, autumn vineyards | https://unsplash.com/photos/7Zx1UNYjG04 | Jonah Townsley |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.

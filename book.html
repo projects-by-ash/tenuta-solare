@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=24">
+<link rel="stylesheet" href="css/style.css?v=25">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,21 +20,57 @@
   </nav>
 </header>
 
-<main id="main" style="padding-top:80px">
-  <section class="band"><div class="wrap">
-    <p class="kicker">Book</p>
-    <h1 style="font-size:clamp(44px,6vw,72px)">Plan your stay</h1>
-    <p>Tell us your dates and we will confirm availability within a day. Booking direct gets you our best rate and a welcome bottle.</p>
-    <form class="form-grid" action="book.html" method="get" style="margin-top:32px">
-      <label>Check in<input type="date" name="checkin" required></label>
-      <label>Check out<input type="date" name="checkout" required></label>
-      <label>Guests<select name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
-      <label>Room type<select name="room"><option>Farmhouse suite</option><option>Vineyard cottage</option><option>No preference</option></select></label>
-      <label>Name<input type="text" name="name" autocomplete="name" required></label>
-      <label>Email<input type="email" name="email" autocomplete="email" required></label>
-      <label class="full">Anything we should know?<textarea name="notes" rows="4" placeholder="Anniversary, dietary needs, harvest experience..."></textarea></label>
-      <div class="full"><button class="btn btn-solid" type="submit">Request booking</button><p class="stub-note">Demo form: this practice site has no booking system yet, so nothing is sent.</p></div>
+<main id="main">
+  <section class="page-hero xp-hero bk-hero"><img src="https://images.unsplash.com/photo-1764709981888-65e5389f4abc?auto=format&amp;fit=crop&amp;w=2000&amp;q=75" alt=""><div class="wrap"><p class="eyebrow">Book</p><h1>Plan your stay <em>among the vines</em></h1><p class="lede">Choose your dates and your room, add what you would like to do, and we will confirm everything within a day.</p></div></section>
+
+  <section class="band bk-band"><div class="wrap bk-grid">
+    <form class="bk-form" action="book.html" method="get">
+      <fieldset class="reveal"><legend><span>1</span>Your dates</legend>
+        <div class="bk-row bk-row-3">
+          <label class="bk-field">Check in<input type="date" name="checkin" min="2026-03-01" required></label>
+          <label class="bk-field">Check out<input type="date" name="checkout" min="2026-03-02" required></label>
+          <label class="bk-field">Guests<select name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
+        </div>
+      </fieldset>
+      <fieldset class="reveal"><legend><span>2</span>Your room</legend>
+        <div class="bk-rooms"><label class="bk-room"><input type="radio" name="room" value="Farmhouse Suite" checked><span class="bk-room-ph"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="Suite with a wooden bed and garden view" loading="lazy"></span><span class="bk-room-body"><b>Farmhouse Suite</b><span>In the original villa, 45 to 60 m², up to 3 guests</span></span><span class="bk-tick" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span></label><label class="bk-room"><input type="radio" name="room" value="Vineyard Cottage"><span class="bk-room-ph"><img src="https://images.unsplash.com/photo-1788024149637-b9840b28aa2d?auto=format&amp;fit=crop&amp;w=700&amp;q=75" alt="A small white cottage among terraced vines" loading="lazy"></span><span class="bk-room-body"><b>Vineyard Cottage</b><span>Among the vines with a private terrace, 65 to 80 m², up to 4 guests</span></span><span class="bk-tick" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span></label></div>
+      </fieldset>
+      <fieldset class="reveal"><legend><span>3</span>Add to your stay</legend>
+        <div class="bk-adds"><label class="bk-add"><input type="checkbox" name="addon" value="tasting"><span><b>Dal Fuoco tasting menu</b><span>Six courses at La Brace, €95 per person</span></span></label><label class="bk-add"><input type="checkbox" name="addon" value="cellar"><span><b>Cellar and barrel tour</b><span>Daily at 11:00 or 15:30, €40 per person</span></span></label><label class="bk-add"><input type="checkbox" name="addon" value="fire"><span><b>Fire and steak class</b><span>Tuesdays and Fridays, €120 per person</span></span></label><label class="bk-add"><input type="checkbox" name="addon" value="harvest"><span><b>Harvest morning</b><span>September and October, €85 per person</span></span></label><label class="bk-add"><input type="checkbox" name="addon" value="transfer"><span><b>Airport transfer</b><span>From Florence or Pisa, €140 each way</span></span></label><label class="bk-add"><input type="checkbox" name="addon" value="flowers"><span><b>Flowers and a bottle in the room</b><span>For a birthday or anniversary, €60</span></span></label></div>
+      </fieldset>
+      <fieldset class="reveal"><legend><span>4</span>Your details</legend>
+        <div class="bk-row">
+          <label class="bk-field">First name<input type="text" name="first" autocomplete="given-name" required></label>
+          <label class="bk-field">Last name<input type="text" name="last" autocomplete="family-name" required></label>
+          <label class="bk-field">Email<input type="email" name="email" autocomplete="email" required></label>
+          <label class="bk-field">Phone<input type="tel" name="phone" autocomplete="tel"></label>
+          <label class="bk-field bk-full">Special requests<textarea name="notes" rows="4" placeholder="An anniversary, dietary needs, arrival time..."></textarea></label>
+        </div>
+      </fieldset>
+      <div class="bk-submit reveal"><button class="btn btn-solid" type="submit">Request my booking</button><p>We reply within a day to confirm your room. Nothing is charged until then.</p></div>
     </form>
+
+    <aside class="bk-aside reveal" aria-label="Why book direct">
+      <p class="kicker">Why book direct</p>
+      <h2>The best of the estate, from the first night</h2>
+      <ul class="bk-why"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Our best rate, always</b>Lower than any booking site, with no fees.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Breakfast included</b>Estate olive oil, honey and bread every morning.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>A welcome bottle</b>Solare Rosso waiting in your room.</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Flexible cancellation</b>Free up to 14 days before you arrive.</span></li></ul>
+      <div class="bk-contact"><h3>Prefer to talk?</h3><p>Our team is here every day from 8:00 to 22:00.</p><p><a href="tel:+390000000000">+39 000 000 0000</a><br><a href="mailto:ciao@tenutasolare.example">ciao@tenutasolare.example</a></p></div>
+    </aside>
+  </div></section>
+
+  <section class="band xp-faq-band bk-faq">
+    <div class="wrap faq">
+      <div><p class="kicker reveal">Good to know</p><h2 class="reveal">Before you arrive</h2><p class="reveal">Anything else? Write to us at ciao@tenutasolare.example and we will reply within a day.</p></div>
+      <div class="reveal"><details><summary>What time is check-in and check-out?</summary><p>Check-in is from 15:00 and check-out is by 11:00. If you arrive early or leave late, we are happy to keep your bags and you are welcome to use the pool and terrace.</p></details><details><summary>What is the cancellation policy?</summary><p>You can cancel free of charge up to 14 days before arrival. After that we charge the first night. During the harvest in September and October the free period is 30 days.</p></details><details><summary>Can we bring children?</summary><p>Yes. Children of all ages are welcome. Cottages have a day bed, and we can add a cot to any room free of charge.</p></details><details><summary>Are pets allowed?</summary><p>Well-behaved dogs are welcome in the Vineyard Cottages for €25 a night. Let us know when you book so we can prepare a bed and bowls.</p></details><details><summary>How do we get here?</summary><p>We are about an hour from Florence airport and an hour and a half from Pisa. A car is the easiest way to explore, or we can arrange a transfer.</p></details></div>
+    </div>
+  </section>
+  <section class="band xp-more"><div class="wrap">
+    <h2 class="reveal">More of the estate</h2>
+    <div class="xp-cards">
+      <a class="xp-card reveal" href="stay.html"><div class="ph"><img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Suite with a wooden bed and garden view" loading="lazy"></div><p class="kicker">Stay</p><h3>Twelve rooms among the vines</h3></a>
+      <a class="xp-card reveal" href="dine.html"><div class="ph"><img src="https://images.unsplash.com/photo-1614119068601-483274e9dcb7?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Steak lifted from a flaming charcoal grill" loading="lazy"></div><p class="kicker">Dine</p><h3>La Brace, cooking over fire</h3></a>
+      <a class="xp-card reveal" href="wine.html"><div class="ph"><img src="https://images.unsplash.com/photo-1738544475553-4475fb29b9a4?auto=format&amp;fit=crop&amp;w=900&amp;q=75" alt="Bottles resting in the wine cellar" loading="lazy"></div><p class="kicker">Wine</p><h3>Our wines and the cellar</h3></a>
+    </div>
   </div></section>
 </main>
 <footer class="site-footer">
