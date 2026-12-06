@@ -15,7 +15,7 @@ python3 -m http.server 8000
 ```
 index.html          Homepage (finished)
 stay.html           Built
-dine.html           Stub
+dine.html           Built
 wine.html           Built
 experiences.html    Built
 book.html           Booking request form (demo, sends nothing)
@@ -66,6 +66,10 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Stay: cottage bathroom | https://unsplash.com/photos/58qHGTnnUIo | Poojan Thanekar |
 | Stay: cottage terrace | https://unsplash.com/photos/z3lhOMyuwsA | Seth Vega |
 | Stay: cottage patio | https://unsplash.com/photos/JBbUJpq2WF8 | Jonah Townsley |
+| Dine: hero, candlelit table at sunset | https://unsplash.com/photos/NvGyjAwG1Gg | Tomi Saputra |
+| Dine: chef plating steak | https://unsplash.com/photos/MaWMfm-HCqQ | Urban Gyllström |
+| Dine: fresh pasta by hand | https://unsplash.com/photos/4nXkhLCrkLo | Jorge Zapata |
+| Dine: estate olive oil | https://unsplash.com/photos/M88V7K64hTA | Ahmet Koç |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
