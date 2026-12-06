@@ -533,3 +533,9 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 }
 @media (max-width:960px){.st-room{grid-template-columns:1fr}.st-flip .st-media{order:0}.st-gal{flex:none;min-height:0}.st-gal figure{aspect-ratio:4/3}}
 @media (max-width:520px){.st-am,.st-facts{grid-template-columns:1fr}.st-hero{min-height:100svh}}
+/* Stay galleries: photo ends exactly level with the bottom of the text column; arrows sit just below */
+.st-media{margin-bottom:-64px}
+.st-gal{flex:1 1 0;min-height:0}
+.st-gal img{position:absolute;inset:0}
+.st-gal-foot{height:48px;flex:none}
+@media (max-width:960px){.st-media{margin-bottom:0}.st-gal{flex:none}}
