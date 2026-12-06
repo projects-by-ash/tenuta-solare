@@ -48,12 +48,9 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
 
 ## Hero video
-The hero crossfades three slow-motion clips from Pexels (free licence), loaded straight from Pexels, in an 18-second CSS loop:
-- Harvesting grapes, by Taiki Clochette: https://www.pexels.com/video/34543000/
-- Red wine pouring, by K: https://www.pexels.com/video/4061837/
-- Sunlight through leaves, by Gram Film: https://www.pexels.com/video/4356119/
-
-Phones and visitors who prefer reduced motion only get the first clip. Until it loads (or if it can't), a sharp Unsplash photo of grapes at first light shows instead.
+The hero plays a slow drone shot over a Tuscan villa among the hills, by Oskar Gross on Pexels (free licence):
+https://www.pexels.com/video/34350685/ . It loads straight from Pexels at 2560×1440. Until it loads (or if it can't),
+a sharp Unsplash photo of the vineyard at sunset (Johny Goerend) shows instead.
 
 ## How it works without JavaScript
 - Mobile menu: a hidden checkbox and a label (the hamburger icon)
