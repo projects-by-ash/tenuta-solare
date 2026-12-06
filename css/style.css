@@ -490,6 +490,7 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 .st-cottages{background:var(--beige)}
 .st-room-band{scroll-margin-top:80px}
 .st-room{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:stretch}
+.st-flip{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
 .st-flip .st-media{order:2}
 .st-media{display:flex;flex-direction:column}
 .st-gal{flex:1;min-height:420px;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:var(--radius);background:var(--beige);scrollbar-width:none}
