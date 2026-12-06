@@ -60,11 +60,12 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Stay: suite bathroom | https://unsplash.com/photos/N28_W8cQn5M | Dan Smedley |
 | Stay: suite window view | https://unsplash.com/photos/BK7d-XuN2co | Alessandro Guarino |
 | Stay: suite dresser | https://unsplash.com/photos/Bpaie4LlJSY | Clay Banks |
-| Stay: cottage bedroom | https://unsplash.com/photos/1yv5NSV0B-Y | Howard Walsh |
-| Stay: cottage vineyard window | https://unsplash.com/photos/foKfHxOTwOQ | Evgeni Gitlits |
+| Stay: cottage among the vines | https://unsplash.com/photos/RSb_8pXKW00 | Ositadinma Onyeobi |
+| Stay: cottage bedroom | https://unsplash.com/photos/fS-glN1EdSY | Grant Durr |
+| Stay: cottage sunset window | https://unsplash.com/photos/pbXEoseiUOc | Casper Westera |
 | Stay: cottage bathroom | https://unsplash.com/photos/58qHGTnnUIo | Poojan Thanekar |
-| Stay: cottage terrace doors | https://unsplash.com/photos/5AnyqjGmHUY | Caroline Badran |
-| Stay: cottage window view | https://unsplash.com/photos/9mrdIYR5fDE | Alessandro Guarino |
+| Stay: cottage terrace | https://unsplash.com/photos/z3lhOMyuwsA | Seth Vega |
+| Stay: cottage patio | https://unsplash.com/photos/JBbUJpq2WF8 | Jonah Townsley |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
