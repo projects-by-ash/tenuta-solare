@@ -17,7 +17,7 @@ index.html          Homepage (finished)
 stay.html           Stub
 dine.html           Stub
 wine.html           Stub
-experiences.html    Stub
+experiences.html    Built
 book.html           Booking request form (demo, sends nothing)
 css/style.css       All styles (palette and fonts at the top)
 ```
@@ -43,6 +43,9 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | A day: lunch under the pergola | https://unsplash.com/photos/0nLUljZ1cls | Paulina S. |
 | A day: cellar tour | https://unsplash.com/photos/ymeKNdGU3R0 | Liv Kao |
 | A day: sunset terrace | https://unsplash.com/photos/0Nbbp8TfDBc | Mattia Poli |
+| Private winemaker dinner | https://unsplash.com/photos/2NanN16SP7s | Fantesca Estate & Winery |
+| Proposal on the ridge | https://unsplash.com/photos/O1fZYFpXvFQ | Ani Kolleshi |
+| Group and company days | https://unsplash.com/photos/nnQO__uWMrE | Birk Enwald |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
