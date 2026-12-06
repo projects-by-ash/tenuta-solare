@@ -1,0 +1,24 @@
+name: Self-host media (one-time)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/selfhost-media.yml', '.github/selfhost.py']
+permissions:
+  contents: write
+concurrency: selfhost-media
+jobs:
+  selfhost:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download media and rewrite paths
+        run: python3 .github/selfhost.py
+      - name: Commit and remove this job
+        run: |
+          git rm -q .github/workflows/selfhost-media.yml .github/selfhost.py
+          git add -A assets *.html
+          git -c user.name="github-actions[bot]" -c user.email="41898900+github-actions[bot]@users.noreply.github.com" commit -q -m "Self-host all images and the hero video"
+          git push origin HEAD:main
