@@ -673,3 +673,7 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 .xp-cards-4{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1100px){.xp-cards-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.xp-cards-4{grid-template-columns:1fr}}
+/* Spacing audit: room arrows hang below the photo, so the band adds their height to keep a full gap under them */
+@media (min-width:961px){.st-room-band{padding-bottom:calc(var(--section-y) + 64px)}}
+.wn-years li:last-child{padding-bottom:0}
+.badge{padding-top:0;padding-bottom:0}
