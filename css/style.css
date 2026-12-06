@@ -691,3 +691,12 @@ main>.band:not(.gallery-band,.reviews,.xp-cal-band,.xp-faq-band,.wn-terroir,.wn-
 .socials svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .socials a:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
 .socials a:focus-visible{outline:2px solid var(--terracotta);outline-offset:3px}
+
+/* FAQ: smooth open/close (Chromium 131+; others open instantly) */
+.faq details::details-content{block-size:0;opacity:0;overflow:clip}
+.faq details[open]::details-content{block-size:auto;opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .faq details{interpolate-size:allow-keywords}
+  .faq details::details-content{transition:block-size .45s var(--ease),opacity .45s var(--ease),content-visibility .45s allow-discrete}
+  .faq summary::after{transition:transform .45s var(--ease)}
+}
