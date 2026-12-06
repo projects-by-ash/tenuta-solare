@@ -20,7 +20,6 @@ wine.html           Stub
 experiences.html    Stub
 book.html           Booking request form (demo, sends nothing)
 css/style.css       All styles (palette and fonts at the top)
-assets/video/       Fallback hero clip (slow pan over the hero image)
 ```
 
 ## Images
@@ -49,10 +48,12 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
 
 ## Hero video
-The hero plays an aerial clip of Tuscany by Attila Pergel on Pexels (free licence):
-https://www.pexels.com/video/27401951/ . It loads straight from Pexels (720p on phones, 1080p on larger screens).
-If that can't load, the page falls back to `assets/video/hero-fallback.mp4`, and then to the poster image.
-To host the clip yourself, download it from Pexels, save it as `assets/video/hero.mp4`, and change the `src` values in `index.html`.
+The hero crossfades three slow-motion clips from Pexels (free licence), loaded straight from Pexels, in an 18-second CSS loop:
+- Harvesting grapes, by Taiki Clochette: https://www.pexels.com/video/34543000/
+- Red wine pouring, by K: https://www.pexels.com/video/4061837/
+- Sunlight through leaves, by Gram Film: https://www.pexels.com/video/4356119/
+
+Phones and visitors who prefer reduced motion only get the first clip. Until it loads (or if it can't), a sharp Unsplash photo of grapes at first light shows instead.
 
 ## How it works without JavaScript
 - Mobile menu: a hidden checkbox and a label (the hamburger icon)
@@ -63,7 +64,7 @@ To host the clip yourself, download it from Pexels, save it as `assets/video/her
 
 ## Design
 - Fonts: Cormorant Garamond (headings) and Inter (body), from Google Fonts
-- Colours: cream `#f6efe3`, terracotta `#b5562f`, olive `#5e6b3a`, Chianti red `#7a1f2b`
+- Colours: cream `#f6efe3`, beige `#efe4d2`, olive `#5e6b3a`, dark brown `#2a211c`, orange buttons `#9d4722`, terracotta accents `#b5562f`
 - Motion: background video, fade-up reveals on scroll, image zoom on the feature sections. Motion is turned off for visitors who prefer reduced motion.
 - Ratings, awards and reviews are sample content and are labelled as such on the page.
 
