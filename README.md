@@ -14,7 +14,7 @@ python3 -m http.server 8000
 ## Structure
 ```
 index.html          Homepage (finished)
-stay.html           Stub
+stay.html           Built
 dine.html           Stub
 wine.html           Built
 experiences.html    Built
@@ -54,6 +54,17 @@ Photos are free stock images from Unsplash (Unsplash License), loaded from Unspl
 | Wine: Vin Santo del Sole | https://unsplash.com/photos/L7VB4rOwcRQ | Kateryna T |
 | Wine: the winemaker | https://unsplash.com/photos/8Ivc2OSs_Ng | Timothé Durand |
 | Wine: cellar shop and club | https://unsplash.com/photos/8Q242-OzA7k | Federica Abbinante |
+| Stay: hero, doors onto the hills | https://unsplash.com/photos/aPlq_OV6DaQ | Caroline Badran |
+| Stay: suite with fireplace | https://unsplash.com/photos/W3bI-XFSu5A | Clay Banks |
+| Stay: suite seating corner | https://unsplash.com/photos/UrvtBb0-YEw | Clay Banks |
+| Stay: suite bathroom | https://unsplash.com/photos/N28_W8cQn5M | Dan Smedley |
+| Stay: suite window view | https://unsplash.com/photos/BK7d-XuN2co | Alessandro Guarino |
+| Stay: suite dresser | https://unsplash.com/photos/Bpaie4LlJSY | Clay Banks |
+| Stay: cottage bedroom | https://unsplash.com/photos/1yv5NSV0B-Y | Howard Walsh |
+| Stay: cottage vineyard window | https://unsplash.com/photos/foKfHxOTwOQ | Evgeni Gitlits |
+| Stay: cottage bathroom | https://unsplash.com/photos/58qHGTnnUIo | Poojan Thanekar |
+| Stay: cottage terrace doors | https://unsplash.com/photos/5AnyqjGmHUY | Caroline Badran |
+| Stay: cottage window view | https://unsplash.com/photos/9mrdIYR5fDE | Alessandro Guarino |
 | A day: dinner at La Brace | https://unsplash.com/photos/UEjjO-aJtZ8 | Romain Gal |
 
 To swap a photo, replace its `photo-...` id in the HTML. The badges and icons are inline SVG drawings on purpose.
